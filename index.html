@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Areej Academy - منصة تعليمية للدورات التدريبية">
+    <title>Areej Academy | الرئيسية</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">A</span>
+            <span>Areej Academy</span>
+        </a>
+
+        <button class="menu-toggle" data-menu-toggle
+                aria-label="فتح القائمة" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navbar" data-menu>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">الرئيسية | Home</a></li>
+                <li><a href="courses.html">الدورات | Courses</a></li>
+                <li><a href="details.html">التفاصيل | Details</a></li>
+                <li><a href="register.html">التسجيل | Register</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+<!--القسم الترحيبي Hero-->
+<main>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="section-label">Welcome to Areej Academy</span>
+
+                <h1>
+                    ابدأ رحلتك نحو
+                    <span>مستقبل أفضل</span>
+                </h1>
+
+                <p>
+                    اكتشف عالمًا من المعرفة والمهارات مع أكاديمية أريج.
+                    تعلم مهارات جديدة، وطوّر قدراتك، واصنع مستقبلك.
+                </p>
+
+                <p class="english-text">
+                    Discover new skills, expand your knowledge,
+                    and build a brighter future with Areej Academy.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="courses.html" class="btn btn-primary">
+                        استكشف الدورات | Explore Courses
+                    </a>
+
+                    <a href="register.html" class="btn btn-outline">
+                        سجل الآن | Join Us
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900"
+                     alt="Students learning together">
+            </div>
+        </div>
+    </section>
+    
+<!--قسم المجالات-->
+    <section class="categories section-padding">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">Learning Categories</span>
+                <h2>مجالات التعلم | Learning Fields</h2>
+                <p>اختر المجال الذي يناسب اهتماماتك وأهدافك.</p>
+            </div>
+
+            <div class="categories-grid">
+                <article class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>البرمجة والتكنولوجيا</h3>
+                    <p>Programming & Technology</p>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">🎨</div>
+                    <h3>التصميم والإبداع</h3>
+                    <p>Design & Creativity</p>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">📊</div>
+                    <h3>الإدارة والأعمال</h3>
+                    <p>Business & Management</p>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">📱</div>
+                    <h3>التسويق الرقمي</h3>
+                    <p>Digital Marketing</p>
+                </article>
+            </div>
+        </div>
+    </section>
+<!--قسم الدورات-->
+    <section class="featured section-padding">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">Featured Courses</span>
+                <h2>دوراتنا المميزة | Popular Courses</h2>
+                <p>ابدأ بتعلم مهارات عملية تساعدك في تطوير مستقبلك.</p>
+            </div>
+
+            <div class="courses-grid">
+
+                <article class="course-card">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700"
+                         alt="Web development">
+                    <div class="course-info">
+                        <span class="course-category">Programming</span>
+                        <h3>تطوير مواقع الويب</h3>
+                        <p>Web Development</p>
+                        <p>تعلم HTML وCSS وJavaScript وأنشئ موقعك الأول.</p>
+                        <a href="details.html?course=web" class="text-link">
+                            عرض التفاصيل | View Details
+                        </a>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=700"
+                         alt="Graphic design">
+                    <div class="course-info">
+                        <span class="course-category">Design</span>
+                        <h3>التصميم الجرافيكي</h3>
+                        <p>Graphic Design</p>
+                        <p>اكتشف أساسيات التصميم وأنشئ تصاميم إبداعية.</p>
+                        <a href="details.html?course=design" class="text-link">
+                            عرض التفاصيل | View Details
+                        </a>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=700"
+                         alt="Business management">
+                    <div class="course-info">
+                        <span class="course-category">Business</span>
+                        <h3>إدارة المشاريع</h3>
+                        <p>Project Management</p>
+                        <p>تعلم التخطيط والتنظيم وإدارة المشاريع بفعالية.</p>
+                        <a href="details.html?course=business" class="text-link">
+                            عرض التفاصيل | View Details
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="center-button">
+                <a href="courses.html" class="btn btn-primary">
+                    مشاهدة جميع الدورات | View All Courses
+                </a>
+            </div>
+        </div>
+    </section>
+<!--قسم About-->
+    <section class="about section-padding">
+        <div class="container about-content">
+            <div class="about-text">
+                <span class="section-label">About Areej Academy</span>
+                <h2>من نحن؟ | Who We Are</h2>
+
+                <p>
+                    أكاديمية أريج هي منصة تعليمية تهدف إلى توفير تجربة
+                    تعلم إلكتروني تساعد الأفراد على اكتساب مهارات جديدة
+                    وتطوير قدراتهم في مجالات متنوعة.
+                </p>
+
+                <p class="english-text">
+                    Areej Academy is an online learning platform designed
+                    to help learners develop their skills and knowledge
+                    through different educational courses.
+                </p>
+
+                <a href="courses.html" class="btn btn-primary">
+                    ابدأ التعلم | Start Learning
+                </a>
+            </div>
+
+            <div class="about-highlight">
+                <div class="highlight-icon">🎓</div>
+                <h3>Learn Something New</h3>
+                <p>المعرفة هي بداية كل نجاح.</p>
+                <p>Knowledge is the key to success.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!--Footer-->
+<footer class="footer">
+    <div class="container footer-content">
+        <div class="footer-brand">
+            <h3>Areej Academy</h3>
+            <p>تعلم اليوم، واصنع مستقبلك غدًا.</p>
+            <p>Learn today, build your tomorrow.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>روابط سريعة | Quick Links</h4>
+            <a href="index.html">الرئيسية | Home</a>
+            <a href="courses.html">الدورات | Courses</a>
+            <a href="register.html">التسجيل | Register</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Areej Academy. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

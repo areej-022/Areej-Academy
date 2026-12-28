@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Areej Academy | Courses</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<!--الهيدر وقائمة التنقل-->
+<header class="header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">A</span>
+            <span>Areej Academy</span>
+        </a>
+
+        <button class="menu-toggle" data-menu-toggle
+                aria-label="فتح القائمة" aria-expanded="false">☰</button>
+
+        <nav class="navbar" data-menu>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية | Home</a></li>
+                <li><a href="courses.html" class="active">الدورات | Courses</a></li>
+                <li><a href="details.html">التفاصيل | Details</a></li>
+                <li><a href="register.html">التسجيل | Register</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+<!--عنوان صفحة الدورات-->
+    <section class="page-banner">
+        <div class="container">
+            <span class="section-label">Explore Our Courses</span>
+            <h1>اكتشف دوراتنا التدريبية</h1>
+            <p>Discover courses and develop your skills.</p>
+        </div>
+    </section>
+
+<!-- ازرار تصنيفات الدورات-->
+    <section class="section-padding">
+        <div class="container">
+
+            <div class="section-heading">
+                <h2>جميع الدورات | All Courses</h2>
+                <p>اختر المجال الذي ترغب في تعلمه.</p>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">جميع الدورات</button>
+                <button class="filter-btn" data-filter="programming">البرمجة</button>
+                <button class="filter-btn" data-filter="design">التصميم</button>
+                <button class="filter-btn" data-filter="business">الإدارة</button>
+                <button class="filter-btn" data-filter="marketing">التسويق</button>
+            </div>
+
+<!--بطاقات الدورات-->
+            <div class="courses-grid" id="courseList">
+
+                <article class="course-card" data-category="programming">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700" alt="Web Development">
+                    <div class="course-info">
+                        <span class="course-category">Programming</span>
+                        <h3>تطوير مواقع الويب</h3>
+                        <p>Web Development</p>
+                        <p>تعلم HTML وCSS وJavaScript من البداية.</p>
+                        <p class="course-level">المستوى: مبتدئ | Beginner</p>
+                        <a href="details.html?course=web" class="btn btn-primary">التفاصيل</a>
+                    </div>
+                </article>
+
+                <article class="course-card" data-category="design">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=700" alt="Graphic Design">
+                    <div class="course-info">
+                        <span class="course-category">Design</span>
+                        <h3>التصميم الجرافيكي</h3>
+                        <p>Graphic Design</p>
+                        <p>تعلم مبادئ التصميم والألوان والتكوين.</p>
+                        <p class="course-level">المستوى: مبتدئ | Beginner</p>
+                        <a href="details.html?course=design" class="btn btn-primary">التفاصيل</a>
+                    </div>
+                </article>
+
+                <article class="course-card" data-category="business">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=700" alt="Project Management">
+                    <div class="course-info">
+                        <span class="course-category">Business</span>
+                        <h3>إدارة المشاريع</h3>
+                        <p>Project Management</p>
+                        <p>تعلم التخطيط والتنظيم وإدارة الوقت.</p>
+                        <p class="course-level">المستوى: متوسط | Intermediate</p>
+                        <a href="details.html?course=business" class="btn btn-primary">التفاصيل</a>
+                    </div>
+                </article>
+
+                <article class="course-card" data-category="marketing">
+                    <img src="https://images.unsplash.com/photo- digital-marketing" alt="Digital Marketing">
+                    <div class="course-info">
+                        <span class="course-category">Marketing</span>
+                        <h3>التسويق الرقمي</h3>
+                        <p>Digital Marketing</p>
+                        <p>تعلم التسويق عبر الإنترنت ومنصات التواصل.</p>
+                        <p class="course-level">المستوى: مبتدئ | Beginner</p>
+                        <a href="details.html?course=marketing" class="btn btn-primary">التفاصيل</a>
+                    </div>
+                </article>
+
+                <article class="course-card" data-category="programming">
+                    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=700" alt="JavaScript Programming">
+                    <div class="course-info">
+                        <span class="course-category">Programming</span>
+                        <h3>أساسيات JavaScript</h3>
+                        <p>JavaScript Basics</p>
+                        <p>تعلم أساسيات البرمجة والتفاعل في المواقع.</p>
+                        <p class="course-level">المستوى: متوسط | Intermediate</p>
+                        <a href="details.html?course=javascript" class="btn btn-primary">التفاصيل</a>
+                    </div>
+                </article>
+
+                <article class="course-card" data-category="design">
+                    <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=700" alt="UI UX Design">
+                    <div class="course-info">
+                        <span class="course-category">Design</span>
+                        <h3>تصميم واجهات المستخدم</h3>
+                        <p>UI/UX Design</p>
+                        <p>تعلم تصميم تجارب وواجهات المستخدم.</p>
+                        <p class="course-level">المستوى: متوسط | Intermediate</p>
+                        <a href="details.html?course=uiux" class="btn btn-primary">التفاصيل</a>
+                    </div>
+                </article>
+
+                <article class="course-card" data-category="business">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=700" alt="Leadership">
+                    <div class="course-info">
+                        <span class="course-category">Business</span>
+                        <h3>القيادة وإدارة الفرق</h3>
+                        <p>Leadership & Team Management</p>
+                        <p>طور مهارات القيادة والعمل الجماعي.</p>
+                        <p class="course-level">المستوى: متوسط | Intermediate</p>
+                        <a href="details.html?course=leadership" class="btn btn-primary">التفاصيل</a>
+                    </div>
+                </article>
+
+                <article class="course-card" data-category="marketing">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700" alt="Social Media Marketing">
+                    <div class="course-info">
+                        <span class="course-category">Marketing</span>
+                        <h3>إدارة وسائل التواصل</h3>
+                        <p>Social Media Management</p>
+                        <p>تعلم بناء المحتوى وإدارة الحسابات الرقمية.</p>
+                        <p class="course-level">المستوى: مبتدئ | Beginner</p>
+                        <a href="details.html?course=social" class="btn btn-primary">التفاصيل</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="noCourses" class="no-results" hidden>
+                لا توجد دورات في هذا المجال حاليًا.
+            </p>
+
+        </div>
+    </section>
+
+</main>
+
+<!--Footer-->
+<footer class="footer">
+    <div class="container footer-content">
+        <div class="footer-brand">
+            <h3>Areej Academy</h3>
+            <p>تعلم اليوم، واصنع مستقبلك غدًا.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>روابط سريعة</h4>
+            <a href="index.html">الرئيسية</a>
+            <a href="courses.html">الدورات</a>
+            <a href="register.html">التسجيل</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Areej Academy. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
